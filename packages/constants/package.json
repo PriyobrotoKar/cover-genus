@@ -1,0 +1,25 @@
+{
+  "name": "@cover-letter-ai/constants",
+  "module": "index.js",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.js",
+      "default": "./dist/index.ts"
+    }
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
